@@ -1,5 +1,15 @@
 # Changelog
 
+## [21.4.0](https://github.com/promhippie/github_exporter/compare/v21.3.0...v21.4.0) (2026-11-30)
+
+### Features
+
+* **minor:** update module github.com/go-sql-driver/mysql to v1.11.0 ([#864](https://github.com/promhippie/github_exporter/issues/864)) ([abb722c](https://github.com/promhippie/github_exporter/commit/abb722ca5e9c8009e803f274dbb1344659bbaf9b))
+
+### Bugfixes
+
+* **build:** pass GOARM for arm/v6 and arm/v7 docker builds ([46fee92](https://github.com/promhippie/github_exporter/commit/46fee9212deb281f599fa814f9f52aaf7b2fdfb2))
+
 ## [21.3.0](https://github.com/promhippie/github_exporter/compare/v21.2.1...v21.3.0) (2026-11-23)
 
 ### Features
