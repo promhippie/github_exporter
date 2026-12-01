@@ -7,7 +7,7 @@ golangci-lint = "2.15.0"
 goreleaser = "2.20.3"
 hugo = "0.171.0"
 prek = "0.6.0"
-task = "3.54.0"
+task = "3.55.0"
 
 "github:cloudsmith-io/cloudsmith-cli" = "1.32.0"
 "github:sass/dart-sass" = "1.108.2"
