@@ -1,5 +1,16 @@
 # Changelog
 
+## [21.5.0](https://github.com/promhippie/github_exporter/compare/v21.4.0...v21.5.0) (2026-12-07)
+
+### Features
+
+* **minor:** update alpine docker tag to v3.25 ([#870](https://github.com/promhippie/github_exporter/issues/870)) ([62b9cfc](https://github.com/promhippie/github_exporter/commit/62b9cfcdcf1a87d7d0be36a5bab8529717ff179d))
+* **minor:** update module modernc.org/sqlite to v1.64.0 ([#866](https://github.com/promhippie/github_exporter/issues/866)) ([2e7bf10](https://github.com/promhippie/github_exporter/commit/2e7bf10fd2488c2ad6528cca709dd5c0bf57a009))
+
+### Bugfixes
+
+* **deps:** update alpine:3.25 docker digest to 6944791 ([#871](https://github.com/promhippie/github_exporter/issues/871)) ([3331e58](https://github.com/promhippie/github_exporter/commit/3331e58063c00560d02825830f041f1fcdb9df7c))
+
 ## [21.4.0](https://github.com/promhippie/github_exporter/compare/v21.3.0...v21.4.0) (2026-11-30)
 
 ### Features
