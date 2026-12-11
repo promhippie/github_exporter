@@ -19,7 +19,7 @@ require (
 	github.com/prometheus/exporter-toolkit v0.21.0
 	github.com/ryanuber/go-glob v1.0.0
 	github.com/stretchr/testify v1.12.1
-	github.com/urfave/cli/v3 v3.14.0
+	github.com/urfave/cli/v3 v3.15.0
 	go.uber.org/automaxprocs v1.6.0
 	modernc.org/sqlite v1.64.0
 )
