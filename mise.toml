@@ -9,5 +9,5 @@ hugo = "0.172.0"
 prek = "0.6.1"
 task = "3.55.0"
 
-"github:cloudsmith-io/cloudsmith-cli" = "1.32.2"
+"github:cloudsmith-io/cloudsmith-cli" = "1.32.3"
 "github:sass/dart-sass" = "1.109.0"
