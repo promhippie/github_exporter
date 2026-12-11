@@ -5,7 +5,7 @@ cosign = "3.1.6"
 go = "1.27.5"
 golangci-lint = "2.16.0"
 goreleaser = "2.20.6"
-hugo = "0.172.0"
+hugo = "0.172.1"
 prek = "0.6.1"
 task = "3.55.0"
 
