@@ -1,5 +1,21 @@
 # Changelog
 
+## [21.6.0](https://github.com/promhippie/github_exporter/compare/v21.5.0...v21.6.0) (2026-12-15)
+
+* **deps:** bump github.com/klauspost/compress from 1.20.1 to 1.20.2 ([7551e3b](https://github.com/promhippie/github_exporter/commit/7551e3bb89ab9df992606549f28c5b136fb58b62))
+
+### Features
+
+* **minor:** update module github.com/urfave/cli/v3 to v3.15.0 ([#887](https://github.com/promhippie/github_exporter/issues/887)) ([1f1856d](https://github.com/promhippie/github_exporter/commit/1f1856d91edd6348db2ecfd5a29ca5155b2aeb41))
+
+### Bugfixes
+
+* **deps:** update golang:1.27.5-alpine docker digest to 116c17d ([#885](https://github.com/promhippie/github_exporter/issues/885)) ([47e3fc7](https://github.com/promhippie/github_exporter/commit/47e3fc7229ccb9218e42e788e50f7c2d48e43d55))
+* **deps:** update golang:1.27.5-alpine docker digest to 373193b ([#880](https://github.com/promhippie/github_exporter/issues/880)) ([48585ef](https://github.com/promhippie/github_exporter/commit/48585ef6e463710d93da1fd0c8577524d280f820))
+* **patch:** update golang docker tag to v1.27.5 ([#878](https://github.com/promhippie/github_exporter/issues/878)) ([6e2caaa](https://github.com/promhippie/github_exporter/commit/6e2caaa1e6cb733b90ec8331445bfedc13f4ebe8))
+* **patch:** update module github.com/urfave/cli/v3 to v3.15.1 ([#891](https://github.com/promhippie/github_exporter/issues/891)) ([91d4937](https://github.com/promhippie/github_exporter/commit/91d493768016c449afc1ffea4903651f1d7b42a0))
+* **patch:** update module github.com/urfave/cli/v3 to v3.15.2 ([#892](https://github.com/promhippie/github_exporter/issues/892)) ([57c47cd](https://github.com/promhippie/github_exporter/commit/57c47cdb72f529977f9a23fb2de0b3d02dbc0165))
+
 ## [21.5.0](https://github.com/promhippie/github_exporter/compare/v21.4.0...v21.5.0) (2026-12-07)
 
 ### Features
