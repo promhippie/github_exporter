@@ -633,7 +633,7 @@ access the exporter at
 <dt>GITHUB_EXPORTER_APP_ID</dt>
 <dd>App ID for the GitHub app, defaults to <code>0</code></dd>
 <dt>GITHUB_EXPORTER_INSTALLATION_ID</dt>
-<dd>Installation ID for the GitHub app, defaults to <code>0</code></dd>
+<dd>Installation ID for the GitHub app, detected for every configured enterprise, org and repo owner if empty, defaults to <code>0</code></dd>
 <dt>GITHUB_EXPORTER_PRIVATE_KEY</dt>
 <dd>Private key for the GitHub app, also supports file:// and base64://</dd>
 <dt>GITHUB_EXPORTER_BASE_URL</dt>
@@ -677,7 +677,7 @@ access the exporter at
 <dt>GITHUB_EXPORTER_COLLECTOR_STATUS</dt>
 <dd>Enable collector for GitHub service status, defaults to <code>false</code></dd>
 <dt>GITHUB_EXPORTER_RUNNERS_LABELS</dt>
-<dd>List of labels used for runners, comma-separated list, defaults to <code>owner, id, name, os, status</code></dd>
+<dd>List of labels used for runners, group adds the runner group of org and enterprise runners with extra requests, comma-separated list, defaults to <code>owner, id, name, os, status</code></dd>
 </dl>
 <h3 id="web-configuration">Web Configuration</h3>
 <p>If you want to secure the service by TLS or by some basic authentication you can
@@ -1147,6 +1147,20 @@ got to copy the installation ID from the URL, it&rsquo;s the last numeric part o
 As an example for me it&rsquo;s something like
 <code>https://github.com/.../installations/43103110</code> where <code>43103110</code> shows the
 installation ID you need for the exporter.</p>
+<h2 id="multiple-organizations">Multiple organizations</h2>
+<p>If you want to collect metrics from several organizations, or from an
+enterprise and its organizations, install the same application on all of them
+and leave the installation ID empty. The exporter lists the installations of
+the application on startup and uses the matching installation for every
+configured enterprise, org and repo owner:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-txt" data-lang="txt"><span class="line"><span class="cl">GITHUB_EXPORTER_APP_ID=12345
+</span></span><span class="line"><span class="cl">GITHUB_EXPORTER_PRIVATE_KEY=file:///etc/github_exporter/app.pem
+</span></span><span class="line"><span class="cl">GITHUB_EXPORTER_ENTERPRISE=my-enterprise
+</span></span><span class="line"><span class="cl">GITHUB_EXPORTER_ORG=first-org,second-org</span></span></code></pre></div>
+<p>Owners the application is not installed on are logged on startup and use the
+installation of the first configured owner, enterprises first. The exporter
+refuses to start if the application is not installed on any of them.
+Installations created later are only picked up after a restart.</p>
 
 			</section>
 		
