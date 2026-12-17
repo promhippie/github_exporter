@@ -155,7 +155,7 @@ SELECT
 	created_at,
 	updated_at,
 	started_at,
-	custom_properties
+	COALESCE(custom_properties, '') AS custom_properties
 FROM
 	workflow_runs
 WHERE
