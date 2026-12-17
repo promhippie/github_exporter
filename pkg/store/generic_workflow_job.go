@@ -275,8 +275,8 @@ SELECT
 	runner_group_id,
 	runner_group_name,
 	workflow_name,
-	environment,
-	custom_properties
+	COALESCE(environment, '') AS environment,
+	COALESCE(custom_properties, '') AS custom_properties
 FROM
 	workflow_jobs
 WHERE
@@ -449,7 +449,7 @@ SELECT
 	owner,
 	repo,
 	workflow_name,
-	runner_group_name,
+	COALESCE(runner_group_name, '') AS runner_group_name,
 	conclusion,
 	COUNT(*) AS count,
 	COALESCE(SUM(queue_duration_seconds), 0.0) AS queue_duration_seconds_total
@@ -459,5 +459,5 @@ GROUP BY
 	owner,
 	repo,
 	workflow_name,
-	runner_group_name,
+	COALESCE(runner_group_name, ''),
 	conclusion;`
