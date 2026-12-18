@@ -1,7 +1,7 @@
 #:schema https://mise.jdx.dev/schema/mise.json
 
 [tools]
-cosign = "3.1.6"
+cosign = "3.1.7"
 go = "1.27.5"
 golangci-lint = "2.16.0"
 goreleaser = "2.20.6"
