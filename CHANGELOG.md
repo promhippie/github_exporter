@@ -1,5 +1,20 @@
 # Changelog
 
+## [21.7.0](https://github.com/promhippie/github_exporter/compare/v21.6.0...v21.7.0) (2026-12-21)
+
+### Features
+
+* add runner group label to org and enterprise runners ([da93a42](https://github.com/promhippie/github_exporter/commit/da93a42321508828165d1555dfbcf8775f29abbf))
+* detect github app installations for every configured owner ([e7144c5](https://github.com/promhippie/github_exporter/commit/e7144c56000fa532fdf9250de5d862362b8904b7))
+* **minor:** update module github.com/urfave/cli/v3 to v3.16.0 ([#904](https://github.com/promhippie/github_exporter/issues/904)) ([0fec2f4](https://github.com/promhippie/github_exporter/commit/0fec2f48baa2a805e89cb842bcf23a433f87ea3d))
+
+### Bugfixes
+
+* **deps:** update docker digests ([#896](https://github.com/promhippie/github_exporter/issues/896)) ([4c7a4f8](https://github.com/promhippie/github_exporter/commit/4c7a4f85e150b62b5eb0038b5dbdc3eb5dd9d2e8))
+* **deps:** update golang:1.27.5-alpine docker digest to 5f45016 ([#897](https://github.com/promhippie/github_exporter/issues/897)) ([e0d0742](https://github.com/promhippie/github_exporter/commit/e0d07429b60dfe2cf326ae01efb3c94c73c3ccd2))
+* **deps:** update golang:1.27.5-alpine docker digest to 8a75a68 ([#901](https://github.com/promhippie/github_exporter/issues/901)) ([d6f214b](https://github.com/promhippie/github_exporter/commit/d6f214b686b91227d964c0fd6a35204fed21e19a))
+* **store:** read legacy NULL columns in workflow queries ([1dc962f](https://github.com/promhippie/github_exporter/commit/1dc962f8c86c2c7897e038030da12b290f74e40e)), closes [#895](https://github.com/promhippie/github_exporter/issues/895)
+
 ## [21.6.0](https://github.com/promhippie/github_exporter/compare/v21.5.0...v21.6.0) (2026-12-15)
 
 * **deps:** bump github.com/klauspost/compress from 1.20.1 to 1.20.2 ([7551e3b](https://github.com/promhippie/github_exporter/commit/7551e3bb89ab9df992606549f28c5b136fb58b62))
