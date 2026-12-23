@@ -1,7 +1,7 @@
 package exporter
 
 import (
-	"github.com/google/go-github/v93/github"
+	"github.com/google/go-github/v94/github"
 )
 
 // Clients resolves the GitHub client used to talk to an owner, which can be
