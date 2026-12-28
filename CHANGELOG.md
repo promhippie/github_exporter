@@ -1,5 +1,24 @@
 # Changelog
 
+## [22.0.0](https://github.com/promhippie/github_exporter/compare/v21.7.0...v22.0.0) (2026-12-28)
+
+### Features
+
+* **major:** update module github.com/google/go-github/v93 to v94 ([#913](https://github.com/promhippie/github_exporter/issues/913)) ([4ed197a](https://github.com/promhippie/github_exporter/commit/4ed197a9c804eab493567aefbc5cc759e862e0dd))
+* **minor:** update module github.com/cenkalti/backoff/v7 to v7.1.0 ([#908](https://github.com/promhippie/github_exporter/issues/908)) ([3cf420a](https://github.com/promhippie/github_exporter/commit/3cf420ae1bd359c510f3bf8ea17ef6b0692fdaa1))
+* **minor:** update module github.com/urfave/cli/v3 to v3.17.0 ([#918](https://github.com/promhippie/github_exporter/issues/918)) ([9f7c24d](https://github.com/promhippie/github_exporter/commit/9f7c24db13163b24656abed1b56d9ac829d20f37))
+
+### Bugfixes
+
+* **patch:** update module github.com/cenkalti/backoff/v7 to v7.1.1 ([#914](https://github.com/promhippie/github_exporter/issues/914)) ([1f4221c](https://github.com/promhippie/github_exporter/commit/1f4221cfe9498589adc0677fdb4c77b58d24ab11))
+* **patch:** update module github.com/cenkalti/backoff/v7 to v7.1.3 ([#917](https://github.com/promhippie/github_exporter/issues/917)) ([e251da9](https://github.com/promhippie/github_exporter/commit/e251da98758b40fed1bb6286fc0f842282e9abf6))
+* **patch:** update module github.com/cenkalti/backoff/v7 to v7.1.4 ([#919](https://github.com/promhippie/github_exporter/issues/919)) ([54882ff](https://github.com/promhippie/github_exporter/commit/54882ffd64cbbee66b7f929a5857e30d76447250))
+* **patch:** update module github.com/cenkalti/backoff/v7 to v7.1.5 ([#921](https://github.com/promhippie/github_exporter/issues/921)) ([b21e419](https://github.com/promhippie/github_exporter/commit/b21e419e8226a38cc8aecd798618225e46fcf848))
+* **patch:** update module github.com/urfave/cli/v3 to v3.16.1 ([d677ee4](https://github.com/promhippie/github_exporter/commit/d677ee49b19ead35e93d2eaf7dfa5bdc43713466))
+* **patch:** update module github.com/urfave/cli/v3 to v3.16.2 ([#911](https://github.com/promhippie/github_exporter/issues/911)) ([00a9574](https://github.com/promhippie/github_exporter/commit/00a9574b954935e0236e2072db2017532075f3b0))
+* **patch:** update module github.com/urfave/cli/v3 to v3.16.3 ([#916](https://github.com/promhippie/github_exporter/issues/916)) ([c1e8f7d](https://github.com/promhippie/github_exporter/commit/c1e8f7d8216ea661254ee7a70596835d8984d274))
+* **patch:** update module github.com/urfave/cli/v3 to v3.17.1 ([#922](https://github.com/promhippie/github_exporter/issues/922)) ([c56b01a](https://github.com/promhippie/github_exporter/commit/c56b01ac162f32710d4e64b4eb70cfbbb2639dd2))
+
 ## [21.7.0](https://github.com/promhippie/github_exporter/compare/v21.6.0...v21.7.0) (2026-12-21)
 
 ### Features
